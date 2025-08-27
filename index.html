@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación html y css</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Evaluación Html y css</h1>
+  </header>
+  <main>
+    <section class="formulario-seccion">
+      <h2>Formulario de Datos del Estudiante</h2>
+      <hr>
+      <form action="#" method="post">
+        <div class="contenedor_datos">
+
+          <div id="nombres_apellidos">
+            <div class="campo">
+              <label for="nombre">Nombres:</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="campo">
+              <label for="apellidos">Apellidos:</label>
+              <input type="text" id="apellidos" name="apellidos" required>
+            </div>
+          </div>
+
+          <div id="grado_materia">
+            <div class="campo">
+              <label for="grado">Grado:</label>
+              <input type="text" id="grado" name="grado" required>
+            </div>
+            <div class="campo">
+              <label for="materia">Materia:</label>
+              <input type="text" id="materia" name="materia" required>
+            </div>
+          </div>
+		  </div>
+
+          <div class="campo">   <br>
+		
+            <label for="calificacion">Calificación:</label>
+            <input type="number" id="calificacion" name="calificacion" min="0" max="5" step="0.1" required>
+          </div>
+
+        </div>
+        <hr>
+        <h2>Preguntas</h2>
+        <div class="preguntas-seccion">
+          <label>Pregunta 1: texto pregunta</label>
+          <p>
+            <input type="radio" name="p1" value="1" required>
+			Respuesta uno
+          </p>
+		  <p> 
+		  <input type="radio" name="p1" value="2">
+		  Respuesta dos
+		  </p>
+		  <p>
+		  <input type="radio" name="p1" value="3">
+		  Respuesta tres
+		  </p>
+		  <p> 
+		  <input type="radio" name="p1" value="4">
+		  Respuesta cuatro
+		  </p>
+		  
+		  
+        </div>
+		<p>Son doce preguntas y cada una tiene un puntaje de 0.5 puntos</p>
+		<button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  
+  <footer>
+  <p>Documento creado para fines educativos.&copy 2025 SENATEC</P>
+  </footer>
+</body>
+</html>
